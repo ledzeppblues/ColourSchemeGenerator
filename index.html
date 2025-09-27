@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="head-container">
+        <input
+          type="color"
+          value="#F55A5A"
+          class="colour-picker"
+          id="colour-picker"
+        />
+
+        <select name="options" id="options">
+          <option value="monochrome" selected>Monochrome</option>
+          <option value="monochrome-dark">Monochrome-dark</option>
+          <option value="monochrome-light">Monochrome-light</option>
+          <option value="analogic">Analogic</option>
+          <option value="complement">Complement</option>
+          <option value="analogic-complement">Analogic-complement</option>
+          <option value="triad">Triad</option>
+        </select>
+
+        <button class="btn" id="btn">Get colour scheme</button>
+      </div>
+    </header>
+
+    <section>
+      <div class="color-container" id="color-container">
+        <div class="test" style="background-color: #f55a5a"></div>
+        <div class="test" style="background-color: #2b283a"></div>
+        <div class="test" style="background-color: #fbf3ab"></div>
+        <div class="test" style="background-color: #aad1b6"></div>
+        <div class="test" style="background-color: #a626d3"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container" id="footer-container">
+        <div class="footer-name"><p>#F55A5A</p></div>
+        <div class="footer-name"><p>#F55A5A</p></div>
+        <div class="footer-name"><p>#2B283A</p></div>
+        <div class="footer-name"><p>#FBF3AB</p></div>
+        <div class="footer-name"><p>#F55A5A</p></div>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
